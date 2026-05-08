@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full Use Subagent"
+  short_description: "Spend AI quota on dev speed"
+  default_prompt: "Use $full-use-subagent for this development task; max out useful parallel subagents and do not optimize for token use."
